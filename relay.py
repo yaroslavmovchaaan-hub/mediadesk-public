@@ -26,7 +26,7 @@ async def secure(request:Request, call_next):
     return response
 
 def page(title,body):
-    return HTMLResponse(f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · MediaDesk</title><style>{CSS}</style></head><body><header><strong><a href="/">MediaDesk</a></strong><nav><a href="/privacy">Privacy</a><a href="/data-deletion">Data deletion</a><a href="/support">Support</a></nav></header><main>{body}</main><footer>MediaDesk · Independent local advertising workspace · Operated by {name}</footer></body></html>""")
+    return HTMLResponse(f"""<!doctype html><html lang="en"><head><meta name="facebook-domain-verification" content="4b6rfyn7iemhbyb67dczp6gq7zhn6s" /><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · MediaDesk</title><style>{CSS}</style></head><body><header><strong><a href="/">MediaDesk</a></strong><nav><a href="/privacy">Privacy</a><a href="/data-deletion">Data deletion</a><a href="/support">Support</a></nav></header><main>{body}</main><footer>MediaDesk · Independent local advertising workspace · Operated by {name}</footer></body></html>""")
 
 @app.get("/")
 def home():
